@@ -1,0 +1,1126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #10141a;
+    font-family: "Bricolage Grotesque", Impact, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    background: linear-gradient(#000000a1), linear-gradient(#cdb57e6e), url(../movies-background/the-god-father.webp) no-repeat center;
+    background-size: cover;
+}
+
+.logo {
+    position: relative;
+    width: 120px;
+    aspect-ratio: 3/2;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.fan {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.p {
+    position: absolute;
+    width: 30%;
+    aspect-ratio: 2/3;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 3px solid #10141a;
+    background: linear-gradient(160deg, hsl(var(--h) 45% 32%), hsl(var(--h) 40% 12%));
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .55);
+    display: flex;
+    align-items: flex-end;
+    padding: 8px;
+    color: #fff;
+    font-weight: 800;
+    font-size: clamp(.6rem, 2vw, 1rem);
+    line-height: 1.1;
+    transform: translateX(var(--x)) rotate(var(--r)) translateY(var(--y));
+    transition: 0.3s;
+}
+
+.p:hover {
+    z-index: 5555;
+}
+
+.p img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.p:nth-child(1) {
+    --x: -165%;
+    --r: -14deg;
+    --y: 10%;
+    --h: 140
+}
+
+.p:nth-child(2) {
+    --x: -85%;
+    --r: -7deg;
+    --y: 3%;
+    --h: 210
+}
+
+.p:nth-child(3) {
+    --x: 0;
+    --r: 0deg;
+    --y: -3%;
+    --h: 20;
+    z-index: 2
+}
+
+.p:nth-child(4) {
+    --x: 85%;
+    --r: 7deg;
+    --y: 3%;
+    --h: 260
+}
+
+.p:nth-child(5) {
+    --x: 165%;
+    --r: 14deg;
+    --y: 10%;
+    --h: 5
+}
+
+header {
+    height: 65px;
+    background: #090a0e6b;
+    width: 100%;
+    padding: 0 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+}
+
+header .logo {
+    font-size: 30px;
+    text-transform: uppercase;
+    color: aliceblue;
+    margin-top: -15px;
+    transform: scale(0.71);
+}
+
+.word {
+    position: relative;
+    z-index: 3;
+    margin-top: 46%;
+    font-size: clamp(1rem, 15vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -.04em;
+    color: #f2c14e;
+    text-shadow: 0 4px 0 #10141a, 0 0 28px rgba(16, 20, 26, .95), 0 0 12px rgba(16, 20, 26, .95);
+    cursor: pointer;
+}
+
+.content {
+    min-height: 100vh;
+    gap: 40px;
+    flex-direction: row;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.content .card {
+    background: url(../posters/movies/the-godfather-part2.webp) no-repeat center;
+    background-size: cover;
+    width: 304px;
+    background-color: black;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    position: relative;
+    z-index: 10;
+    transition: 0.3s;
+    box-shadow: 0 0 10px black;
+    border-width: 0;
+    height: 450px;
+    overflow: hidden;
+    width: 300px;
+    transition: 0.3s;
+}
+.content .card::before {
+    content: "2 awerd, 6 nomination";
+        height: 49px;
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        background-color: #000000a8;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+        font-family: system-ui;
+        backdrop-filter: blur(3px);
+}
+.content .card::after {
+    position: absolute;
+    content: "Watch Now";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #c5c4c4;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(rgb(0 0 0 / 51%), rgb(0 0 0 / 50%));
+    z-index: -1;
+    visibility: hidden;
+    font-size: 33px;
+    backdrop-filter: blur(6px);
+    cursor: pointer;
+}
+
+.content .card:hover::after {
+    visibility: visible;
+}
+.cast-cards .card::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(rgb(0 0 0 / 23%), rgb(0 0 0));
+    z-index: -1;
+    border-radius: 8px;
+    visibility: hidden;
+}
+
+.cast-cards .card:hover::after {
+    visibility: visible;
+}
+
+.card-content {
+    padding: 0 10px;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.card-content h2 {
+    font-size: clamp(1.6rem, 1rem + 1.4vw, 2.2rem);
+    line-height: 1.15;
+    color: #fefefd;
+    font-family: system-ui;
+}
+
+.card-content h2 span {
+    color: #a5a5a3;
+    font-family: system-ui;
+}
+
+.card-content p.type {
+    font-size: 17px;
+    color: #fefefd;
+    letter-spacing: 1px;
+    margin-top: -19px;
+    font-family: system-ui;
+}
+
+.card-content p.type span {
+    background-color: transparent;
+    border: 1px solid;
+    padding: 0 3px;
+    font-size: 18px;
+    color: #ababab;
+    border-radius: 2px;
+}
+
+.card-content div {
+    font-size: 19px;
+    color: #fefefd;
+    position: relative;
+    padding-left: 90px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.card-content div::before {
+    content: "86%";
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    background-color: #11271c91;
+    position: absolute;
+    left: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    border: 3px solid #21d07a;
+    transform: scale(0.5);
+    opacity: 0;
+    animation: score 2s 1s forwards;
+}
+
+@keyframes score {
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.card-content a {
+    color: #fefefd;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    font-size: 18px;
+    margin-top: -9px;
+    padding-left: 1px;
+    max-width: 138px;
+}
+
+.card-content a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    color: #a5a5a3;
+}
+
+.card-content h3 {
+    font-size: 24px;
+    color: #fefefd;
+    /* letter-spacing: 1px; */
+    font-family: sans-serif;
+}
+
+.card-content p.description {
+    color: #fefefd;
+    font-family: system-ui;
+    font-size: 17px;
+    margin-top: -20px;
+}
+
+.card-content .creator {
+    color: #fefefd;
+    line-height: 1.5;
+}
+
+.card-content .creator span {
+    font-size: 20px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.card-content .creator span:hover {
+    color: #a5a5a3;
+}
+
+.cast-cards {
+    min-height: 327px;
+    width: 100%;
+    max-width: 100%;
+    padding: 45px 100px 20px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.cast-cards::after {
+    content: "Movie cast";
+    font-size: 27px;
+    color: #fefefd;
+    position: absolute;
+    top: 0;
+    left: 110px;
+    font-family: system-ui;
+}
+
+.cast-cards .cards {
+    display: flex;
+        align-items: center;
+        justify-content: start;
+        overflow-x: auto;
+        gap: 16px;
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: nowrap;
+        padding-bottom: 10px;
+        margin-bottom: 38px;
+        border-radius: 10px;
+        padding: 5px 5px 10px;
+        min-height: 246px;
+}
+
+.cast-cards .cards .card {
+    height: 214px;
+    width: 142px;
+    background-color: black;
+    border-radius: 10px;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    position: relative;
+    z-index: 10;
+    transition: 0.3s;
+    box-shadow: 0px 0px 6px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: end;
+    padding: 0 20px 20px;
+    gap: 3px;
+}
+.cast-cards .cards .card:hover {
+    top: -5px;
+}
+.cards::-webkit-scrollbar {
+    height: 10px;
+}
+
+.cards::-webkit-scrollbar-thumb {
+    background-color: #cdb57e6e;
+    border-radius: 10px;
+}
+
+.cards::-webkit-scrollbar-track {
+    background-color: #10141a;
+    box-shadow: 0 0 5px black;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.card h4,
+.card h5,
+.card span {
+    visibility: hidden;
+}
+
+.card h4 {
+    color: #fefefd;
+    font-size: 22px;
+    font-family: system-ui;
+    line-height: 1.2;
+    padding-bottom: 5px;
+}
+
+.card h5 {
+    font-size: 15px;
+    color: aliceblue;
+    font-family: serif;
+}
+
+.card span {
+    font-size: 14px;
+    font-family: serif;
+    color: #dbd362;
+}
+
+.card img:hover::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(black);
+    border-radius: 10px;
+}
+
+.card:hover>h4,
+.card:hover>h5,
+.card:hover>span {
+    visibility: visible;
+}
+
+::selection {
+    background-color: #f1cf7f;
+    color: #1d1d1c;
+}
+
+/* Mn 1024px l-te7t: card l-foq w content te7tha */
+@media (max-width: 1024px) {
+    .content {
+        min-height: auto;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 22px;
+    }
+
+    .card-content {
+        width: 100%;
+        padding: 0;
+        align-items: flex-start;
+    }
+    .card-content h2 {
+        font-size: clamp(1.6rem, 1.7rem + 1.4vw, 2.2rem);
+    }
+}
+
+/* 300px -> 480px */
+@media (min-width: 300px) and (max-width: 480px) {
+    header {
+        height: 50px;
+        padding: 0 12px;
+    }
+
+    header .logo {
+        transform: scale(0.55);
+        margin-top: -8px;
+    }
+
+    .content {
+        padding: 65px 12px 20px;
+        gap: 16px;
+    }
+
+    .content .card {
+        width: 150px;
+        height: 225px;
+    }
+
+    .content .card::before {
+        height: 30px;
+        font-size: 11px;
+    }
+
+    .content .card::after {
+        font-size: 18px;
+    }
+
+    .card-content {
+        gap: 14px;
+    }
+
+    .card-content p.type {
+        margin-top: -8px;
+    }
+
+    .card-content div {
+        height: 46px;
+        padding-left: 54px;
+    }
+
+    .card-content div::before {
+        height: 44px;
+        width: 44px;
+        font-size: 15px;
+        border-width: 2px;
+    }
+
+    .card-content a {
+        margin-top: -4px;
+    }
+
+    .card-content p.description {
+        margin-top: -8px;
+        font-size: 12px;
+    }
+
+    .cast-cards {
+        min-height: 230px;
+        padding: 0 12px 10px;
+    }
+
+    .cast-cards::after {
+        left: 14px;
+        font-size: 18px;
+    }
+
+    .cast-cards .cards {
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .cast-cards .cards .card {
+        width: 100px;
+        height: 150px;
+        padding: 0 8px 8px;
+    }
+
+    .card h4 {
+        font-size: 13px;
+    }
+
+    .card h5 {
+        font-size: 11px;
+    }
+
+    .card span {
+        font-size: 10px;
+    }
+
+    .cards::-webkit-scrollbar {
+        height: 6px;
+    }
+    .card>h4,
+    .card>h5,
+    .card>span {
+        visibility: visible;
+    }
+
+    .card:hover>h4,
+    .card:hover>h5,
+    .card:hover>span {
+        visibility: hidden;
+    }
+
+    .cast-cards .card::after {
+        visibility: visible;
+    }
+
+    .cast-cards .card:hover::after {
+        visibility: hidden;
+    }
+
+    .card-content h2 {
+        font-size: clamp(1.6rem, 1.7rem + 1.4vw, 2.2rem);
+    }
+
+    .cast-cards .cards {
+        min-height: 178px;
+    }
+}
+
+/* 481px -> 767px */
+@media (min-width: 481px) and (max-width: 767px) {
+    header {
+        height: 55px;
+        padding: 0 25px;
+    }
+
+    header .logo {
+        transform: scale(0.62);
+    }
+
+    .content {
+        padding: 75px 24px 25px;
+        gap: 20px;
+    }
+
+    .content .card {
+        width: 190px;
+        height: 285px;
+    }
+
+    .content .card::before {
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .content .card::after {
+        font-size: 22px;
+    }
+
+    .card-content {
+        gap: 16px;
+    }
+
+    .card-content p.type {
+        margin-top: -10px;
+    }
+
+    .card-content div {
+        height: 54px;
+        padding-left: 64px;
+    }
+
+    .card-content div::before {
+        height: 52px;
+        width: 52px;
+        font-size: 17px;
+    }
+
+    .card-content p.description {
+        margin-top: -10px;
+    }
+
+    .cast-cards {
+        min-height: 245px;
+        padding: 40px 24px 15px;
+    }
+
+    .cast-cards::after {
+        left: 26px;
+    }
+
+    .cast-cards .cards .card {
+        width: 120px;
+        height: 180px;
+        padding: 0 10px 10px;
+    }
+
+    .card h4 {
+        font-size: 15px;
+    }
+
+    .card h5 {
+        font-size: 12px;
+    }
+
+    .card span {
+        font-size: 11px;
+    }
+
+    .cards::-webkit-scrollbar {
+        height: 7px;
+    }
+    .card>h4,
+    .card>h5,
+    .card>span {
+        visibility: visible;
+    }
+
+    .card:hover>h4,
+    .card:hover>h5,
+    .card:hover>span {
+        visibility: hidden;
+    }
+
+    .cast-cards .card::after {
+        visibility: visible;
+    }
+
+    .cast-cards .card:hover::after {
+        visibility: hidden;
+    }
+}
+
+/* 768px -> 1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+    header {
+        padding: 0 50px;
+    }
+
+    .content {
+        padding: 95px 45px 35px;
+        gap: 26px;
+    }
+
+    .content .card {
+        width: 245px;
+        height: 368px;
+    }
+
+    .content .card::before {
+        height: 44px;
+        font-size: 16px;
+    }
+
+    .card-content {
+        max-width: 780px;
+        gap: 20px;
+    }
+
+    .card-content div {
+        height: 62px;
+        padding-left: 74px;
+    }
+
+    .card-content div::before {
+        height: 60px;
+        width: 60px;
+        font-size: 20px;
+    }
+
+    .cast-cards {
+        padding: 45px 45px 20px;
+    }
+
+    .cast-cards::after {
+        left: 48px;
+    }
+
+    .cast-cards .cards .card {
+        width: 135px;
+        height: 205px;
+    }
+}
+
+/* 1600px -> 2199px */
+@media (min-width: 1600px) {
+    header {
+        height: 80px;
+        padding: 0 180px;
+    }
+
+    header .logo {
+        transform: scale(0.85);
+    }
+
+    .content {
+        padding: 100px 120px 40px;
+        gap: 60px;
+    }
+
+    .content .card {
+        width: 380px;
+        height: 570px;
+    }
+
+    .content .card::before {
+        height: 60px;
+        font-size: 24px;
+    }
+
+    .card-content {
+        gap: 30px;
+    }
+
+    .card-content h2 {
+        font-size: 3rem;
+    }
+
+    .card-content p.type {
+        font-size: 22px;
+    }
+
+    .card-content p.type span {
+        font-size: 21px;
+    }
+
+    .card-content div {
+        height: 85px;
+        padding-left: 105px;
+        font-size: 24px;
+    }
+
+    .card-content div::before {
+        height: 85px;
+        width: 85px;
+        font-size: 30px;
+    }
+
+    .card-content a {
+        font-size: 23px;
+    }
+
+    .card-content h3 {
+        font-size: 30px;
+    }
+
+    .card-content p.description {
+        font-size: 22px;
+    }
+
+    .card-content .creator {
+        font-size: 21px;
+    }
+
+    .card-content .creator span {
+        font-size: 25px;
+    }
+
+    .cast-cards {
+        min-height: 410px;
+        padding: 60px 120px 30px;
+    }
+
+    .cast-cards::after {
+        left: 125px;
+        font-size: 34px;
+    }
+
+    .cast-cards .cards {
+        gap: 24px;
+    }
+
+    .cast-cards .cards .card {
+        width: 185px;
+        height: 280px;
+    }
+
+    .card h4 {
+        font-size: 24px;
+    }
+
+    .card h5 {
+        font-size: 17px;
+    }
+
+    .card span {
+        font-size: 16px;
+    }
+}
+
+/* 2200px l-foq */
+@media (min-width: 2200px) {
+    header {
+        height: 105px;
+        padding: 0 240px;
+    }
+
+    header .logo {
+        transform: scale(1.1);
+    }
+
+    .content {
+        padding: 130px 180px 50px;
+        gap: 80px;
+    }
+
+    .content .card {
+        width: 500px;
+        height: 750px;
+    }
+
+    .content .card::before {
+        height: 75px;
+        font-size: 32px;
+    }
+
+    .card-content {
+        gap: 40px;
+    }
+
+    .card-content h2 {
+        font-size: 4.2rem;
+    }
+
+    .card-content p.type {
+        font-size: 30px;
+    }
+
+    .card-content p.type span {
+        font-size: 28px;
+    }
+
+    .card-content div {
+        height: 115px;
+        padding-left: 140px;
+        font-size: 32px;
+    }
+
+    .card-content div::before {
+        height: 110px;
+        width: 110px;
+        font-size: 40px;
+        border-width: 5px;
+    }
+
+    .card-content a {
+        font-size: 30px;
+    }
+
+    .card-content h3 {
+        font-size: 40px;
+    }
+
+    .card-content p.description {
+        font-size: 30px;
+    }
+
+    .card-content .creator {
+        font-size: 28px;
+    }
+
+    .card-content .creator span {
+        font-size: 34px;
+    }
+
+    .cast-cards {
+        min-height: 540px;
+        padding: 80px 180px 40px;
+    }
+
+    .cast-cards::after {
+        left: 185px;
+        font-size: 45px;
+    }
+
+    .cast-cards .cards {
+        gap: 32px;
+    }
+
+    .cast-cards .cards .card {
+        width: 245px;
+        height: 370px;
+    }
+
+    .card h4 {
+        font-size: 32px;
+    }
+
+    .card h5 {
+        font-size: 22px;
+    }
+
+    .card span {
+        font-size: 20px;
+    }
+
+    .cards::-webkit-scrollbar {
+        height: 14px;
+    }
+}
+
+/* --- Dynamic Score Circle --- */
+.score {
+    --score-color: #21d07a;
+    position: relative;
+    padding-left: 0 !important;
+    gap: 12px;
+}
+
+.score .score-value {
+    height: 66px;
+    width: 66px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background-color: #11271c91;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fefefd;
+    border: 3px solid var(--score-color);
+    font-family: system-ui;
+}
+
+.score::before {
+    content: none !important;
+}
+
+/* --- Trailer Modal --- */
+.trailer-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.82);
+    backdrop-filter: blur(8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 10000;
+}
+
+.trailer-modal.open {
+    display: flex;
+}
+
+.trailer-box {
+    position: relative;
+    width: min(920px, 95vw);
+    background: #10141a;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+}
+
+.trailer-box video {
+    width: 100%;
+    max-height: 75vh;
+    display: block;
+    background: #000;
+}
+
+.trailer-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(16, 20, 26, 0.85);
+    color: #fefefd;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.trailer-close:hover {
+    background: #f2c14e;
+    color: #10141a;
+}
+
+/* --- Cast Scroll Buttons & Drag --- */
+.cast-cards .cards.dragging {
+    cursor: grabbing;
+    user-select: none;
+}
+
+.cast-nav-btn {
+    position: absolute;
+    top: 56%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(16, 20, 26, 0.85);
+    color: #f1cf7f;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 20;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    transition: 0.2s;
+}
+
+.cast-nav-btn:hover {
+    background: #f1cf7f;
+    color: #10141a;
+}
+
+.cast-nav-btn.prev {
+    left: 55px;
+}
+
+.cast-nav-btn.next {
+    right: 55px;
+}
+
+.cast-nav-btn.hidden {
+    display: none;
+}
+
+/* --- Poster Subtle 3D Tilt --- */
+.content .card {
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+@media (max-width: 1024px) {
+    .cast-nav-btn.prev {
+        left: 10px;
+    }
+
+    .cast-nav-btn.next {
+        right: 10px;
+    }
+}
