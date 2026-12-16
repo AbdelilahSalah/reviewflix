@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - REVIEWFLIX</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header id="aboutHeader">
+        <div class="logo">
+            <div class="fan">
+                <div class="p"><img src="logo/breaking-bad.webp" alt="Breaking Bad"></div>
+                <div class="p"><img src="logo/better-call-saul.webp" alt="Better Call Saul"></div>
+                <div class="p"><img src="logo/vikings.webp" alt="Vikings"></div>
+                <div class="p"><img src="logo/shawshank.webp" alt="The Sopranos"></div>
+                <div class="p"><img src="logo/the-godfather.webp" alt="La Casa de Papel"></div>
+            </div>
+            <a class="word" href="index.html">Review</a>
+        </div>
+        <nav>
+            <a href="index.html">
+                <p>home</p>
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <a href="index.html#series">
+                <p>series</p>
+                <i class="fa-solid fa-tv"></i>
+            </a>
+            <a href="index.html#movies">
+                <p>movies</p>
+                <i class="fa-solid fa-film"></i>
+            </a>
+            <a href="index.html#animes">
+                <p>animes</p>
+                <img style="margin-bottom: -10px;
+                    width: 40px;color: #f2c14e;;" src="png/Gemini_Generated_Image_ubmoujubmoujubmo.png" class="fa-solid fa-paw"></img>
+            </a>
+            <a href="contact.html">
+                <p>contact</p>
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </nav>
+    </header>
+
+    <main class="cont">
+        <h1 id="heroGreeting">Hi there,</h1>
+
+        <div class="banner-wrap">
+            <img src="about-background.webp" alt="REVIEWFLIX Banner">
+        </div>
+
+        <h2>Let's talk about REVIEWFLIX</h2>
+        <p class="lead-text">
+            At REVIEWFLIX, we care about the details that make movies, series, and anime memorable. From the story and
+            characters
+            to the overall vibe and honest ratings, we give you a clear picture before you hit play. Whether you're
+            looking for
+            something solid to watch tonight or checking opinions before starting a long series, you're in the right
+            place.
+        </p>
+
+        <div class="stats-grid" id="statsSection">
+            <div class="stat-card">
+                <span class="stat-number" data-target="10">0</span>
+                <span class="stat-label">top series</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" data-target="10">0</span>
+                <span class="stat-label">must-watch movies</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" data-target="10">0</span>
+                <span class="stat-label">curated animes</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-label">honest focus %</span>
+            </div>
+        </div>
+
+        <div class="pillars-box">
+            <div class="pillar-tabs" role="tablist">
+                <button type="button" class="pillar-tab active" data-tab="story">story & plot</button>
+                <button type="button" class="pillar-tab" data-tab="characters">characters</button>
+                <button type="button" class="pillar-tab" data-tab="vibe">visuals & vibe</button>
+                <button type="button" class="pillar-tab" data-tab="rating">honest rating</button>
+            </div>
+            <div class="pillar-panel" id="pillarPanel">
+                <h3 id="pillarTitle">Story & Plot Depth</h3>
+                <p id="pillarText">We look at pacing, originality, and how well a story holds your attention from the
+                    first episode or scene to the finale.</p>
+            </div>
+        </div>
+
+        <div class="cta-row">
+            <a href="index.html#series" class="cta-btn primary">explore reviews</a>
+            <a href="contact.html" class="cta-btn secondary">suggest a title</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="foot-left">
+            <h3>about the page</h3>
+            <a href="about.html">about us</a>
+            <a href="contact.html">contactez-nous</a>
+            <a style="cursor: pointer;"
+                onclick="alert('Thank you so much for visiting! I hope you found your next favorite movie or anime. Stay tuned, more is coming soon! ♥')">message
+                for you</a>
+        </div>
+        <div class="foot-right">
+            <h3>social media</h3>
+            <a target="_blank" href="https://www.facebook.com/abdelilah.salah.494305">facebook</a>
+            <a target="_blank" href="https://www.instagram.com/abde_salaah/">instagram</a>
+            <a style="cursor: pointer;" onclick="alert('0774789687')">whatssap</a>
+        </div>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>REVIEWFLIX</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header id="topHeader">
+        <div class="logo">
+            <div class="fan">
+                <div class="p"><img src="logo/breaking-bad.webp" alt="Breaking Bad"></div>
+                <div class="p"><img src="logo/better-call-saul.webp" alt="Better Call Saul"></div>
+                <div class="p"><img src="logo/vikings.webp" alt="Vikings"></div>
+                <div class="p"><img src="logo/shawshank.webp" alt="The Sopranos"></div>
+                <div class="p"><img src="logo/the-godfather.webp" alt="La Casa de Papel"></div>
+            </div>
+            <a class="word" href="index.html">Review</a>
+        </div>
+
+        <nav>
+            <a href="#series" data-section="series">
+                <p>series</p>
+                <i class="fa-solid fa-tv"></i>
+            </a>
+            <a href="#movies" data-section="movies">
+                <p>movies</p>
+                <i class="fa-solid fa-film"></i>
+            </a>
+            <a href="#animes" data-section="animes">
+                <p>animes</p>
+                <img style="margin-bottom: -10px;
+    width: 40px;color: #f2c14e;;" src="png/Gemini_Generated_Image_ubmoujubmoujubmo.png" class="fa-solid fa-paw"></img>
+            </a>
+            <a href="#trending" data-section="trending">
+                <p>trending</p>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+            </a>
+            <a href="#favorit" data-section="favorit">
+                <p>favorite</p>
+                <i class="fa-solid fa-heart"></i>
+            </a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-bg-slider" aria-hidden="true">
+            <div class="hero-slide is-active">
+                <img class="hero-slide-img" src="./series-background/money-heist.webp" data-desktop="./series-background/money-heist.webp"
+                    data-mobile="./posters/series/better-call-saul.webp" alt="">
+            </div>
+        
+            <div class="hero-slide">
+                <img class="hero-slide-img" src="./movies-background/fight-club.webp" data-desktop="./movies-background/fight-club.webp"
+                    data-mobile="./posters/movies/joker.webp" alt="" loading="lazy">
+            </div>
+        
+            <div class="hero-slide">
+                <img class="hero-slide-img" src="./animes-background/naruto.webp" data-desktop="./animes-background/naruto.webp"
+                    data-mobile="./posters/animes/solo-leveling.webp" alt="" loading="lazy">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="content">
+            <h1>
+                this is where you'll find
+                <span class="words">
+                    <span>REVIEW</span>
+                    <span>STORY</span>
+                    <span>RATING</span>
+                </span>
+            </h1>
+            <p>
+                Discover our honest reviews of movies and series. Each page shows the rating, key details, the trailer
+                and the poster to
+                help you choose more easily! Happy watching to all.
+            </p>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="quickSearch" placeholder="Search movie, series, or anime..." aria-label="Search titles"
+                    autocomplete="off">
+                <button type="button" id="clearSearch" title="Clear search" aria-label="Clear search">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+
+            <div class="main-icons">
+                <div class="links">
+                    <a href="#series">series</a>
+                    <a href="#movies">movies</a>
+                </div>
+                <div class="icons">
+                    <span class="main series">series</span>
+                    <span class="main movies">movies</span>
+                    <span class="main details">animes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="suris" title="Scroll down" role="button" tabindex="0" aria-label="Scroll to series">
+            <span></span>
+        </div>
+
+        <a title="MOBLAND" href="#trending" class="card-main" id="featuredTrendingCard">
+            <i class="fa-solid fa-play"></i>
+        </a>
+    </main>
+
+    <section class="series-class" id="series">
+        <div class="section-bar">
+            <div class="title">
+                <a href="#series" class="active-pill">series</a>
+                <a href="#movies">movies</a>
+                <a href="#animes">animes</a>
+                <a href="#trending">trending</a>
+            </div>
+            <div class="rating-filters" data-target="series">
+                <button type="button" class="filter-btn active" data-min="0">all</button>
+                <button type="button" class="filter-btn" data-min="8.5">8.5+</button>
+                <button type="button" class="filter-btn" data-min="9.0">9.0+</button>
+            </div>
+        </div>
+        <div class="cards">
+            <a href="description-series/money-heist.html" class="card"
+                style="background: url(./posters/series/money-heist.webp) no-repeat center; background-size: cover;">
+                <h3>la casa de papel</h3>
+                <p>A mysterious mastermind recruits eight thi...</p>
+                <p>8.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/peaky-blinders.html" class="card"
+                style="background: url(./posters/series/peaky.webp) no-repeat center; background-size: cover;">
+                <h3>peaky blinders</h3>
+                <p>In post-war Birmingham, a street gang ris...</p>
+                <p>8.7 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/the-sopranos.html" class="card"
+                style="background: url(./posters/series/the-sopranos.webp) no-repeat center; background-size: cover;">
+                <h3>the sopranos</h3>
+                <p>A New Jersey mob boss deals with family and ther...</p>
+                <p>9.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/better-call-saul.html" class="card"
+                style="background: url(./posters/series/better-call-saul.webp) no-repeat center; background-size: cover;">
+                <h3>better call saul</h3>
+                <p>A small-time lawyer transforms into a criminal ...</p>
+                <p>9.0 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/breaking-bad.html" class="card"
+                style="background: url(./posters/series/breaking-bad.webp) no-repeat center; background-size: cover;">
+                <h3>breaking bad</h3>
+                <p>A chemistry teacher turns to making meth to pay ...</p>
+                <p>9.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/game-of-thrones.html" class="card"
+                style="background: url(./posters/series/game-of-thrones.webp) no-repeat center; background-size: cover;">
+                <h3>game of thrones</h3>
+                <p>Noble families fight for control over Westeros ...</p>
+                <p>9.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/the-punisher.html" class="card"
+                style="background: url(./posters/series/the-punisher.webp) no-repeat center; background-size: cover;">
+                <h3>the punisher</h3>
+                <p>A grieving vigilante hunts down those behind hi...</p>
+                <p>8.4 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/vikings.html" class="card"
+                style="background: url(./posters/series/vikings.webp) no-repeat center; background-size: cover;">
+                <h3>vikings</h3>
+                <p>A Norse farmer sets sail across unknown seas for ...</p>
+                <p>8.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/prison-break.html" class="card"
+                style="background: url(./posters/series/prison-break.webp) no-repeat center; background-size: cover;">
+                <h3>prison break</h3>
+                <p>An engineer gets locked up to break out his bro...</p>
+                <p>8.3 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/the-wire.html" class="card"
+                style="background: url(./posters/series/the-wire.webp) no-repeat center; background-size: cover;">
+                <h3>the wire</h3>
+                <p>In Baltimore, crime, police, and politics colli...</p>
+                <p>9.3 <i class="fa-solid fa-star"></i></p>
+            </a>
+        </div>
+    </section>
+
+    <section class="movies-class" id="movies">
+        <div class="section-bar">
+            <div class="title">
+                <a href="#series">series</a>
+                <a href="#movies" class="active-pill">movies</a>
+                <a href="#animes">animes</a>
+                <a href="#trending">trending</a>
+            </div>
+            <div class="rating-filters" data-target="movies">
+                <button type="button" class="filter-btn active" data-min="0">all</button>
+                <button type="button" class="filter-btn" data-min="8.5">8.5+</button>
+                <button type="button" class="filter-btn" data-min="9.0">9.0+</button>
+            </div>
+        </div>
+        <div class="cards">
+            <a href="description-movies/the-godgather.html" class="card"
+                style="background: url(./posters/movies/the-godfather-part2.webp) no-repeat center; background-size: cover;">
+                <h3>the godfather II</h3>
+                <p>Michael Corleone expands his family empire ...</p>
+                <p>9.0 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/fight-club.html" class="card"
+                style="background: url(./posters/movies/fight-club.jpg) no-repeat center; background-size: cover;">
+                <h3>fight club</h3>
+                <p>An insomniac office worker meets a soap maker a...</p>
+                <p>8.8 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/truman-show.html" class="card"
+                style="background: url(./posters/movies/true-man-show.webp) no-repeat center; background-size: cover;">
+                <h3>the truman show</h3>
+                <p>A man discovers his entire life is a live TV sh...</p>
+                <p>8.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/joker.html" class="card"
+                style="background: url(./posters/movies/joker.webp) no-repeat center; background-size: cover;">
+                <h3>joker</h3>
+                <p>A struggling party clown spirals into madness in...</p>
+                <p>8.4 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/interstellar.html" class="card"
+                style="background: url(./posters/movies/interstellar.webp) no-repeat center; background-size: cover;">
+                <h3>Interstellar <br> ( 2014 )</h3>
+                <p>The adventures of a group of explorers who mak...</p>
+                <p>8.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/the-dark-knight.html" class="card"
+                style="background: url(./posters/movies/dark-knight.webp) no-repeat center; background-size: cover;">
+                <h3>the dark knight</h3>
+                <p>Batman faces the chaotic Joker as Gotham fa ...</p>
+                <p>9.1 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/deadpool.html" class="card"
+                style="background: url(./posters/movies/deadpool.webp) no-repeat center; background-size: cover;">
+                <h3>deadpool <br> ( 2016 )</h3>
+                <p>A wisecracking mercenary gets healing ...</p>
+                <p>8.0 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/se7en.html" class="card"
+                style="background: url(./posters/movies/se7en.webp) no-repeat center; background-size: cover;">
+                <h3>se7en</h3>
+                <p>Two detectives hunt a serial killer using seven d...</p>
+                <p>8.6 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/The-Wolf-of-Wall-Street.html" class="card"
+                style="background: url(./posters/movies/the-wolf.webp) no-repeat center; background-size: cover;">
+                <h3>the wolf of wall street</h3>
+                <p>A stockbroker builds a wild fortune through fra...</p>
+                <p>8.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/the-shawshank.html" class="card"
+                style="background: url(./posters/movies/the-shawshank.webp) no-repeat center; background-size: cover;">
+                <h3 style="font-size: 25px;">the shawshank redemption</h3>
+                <p>Two imprisoned men bond over years and find ho...</p>
+                <p>9.3 <i class="fa-solid fa-star"></i></p>
+            </a>
+        </div>
+    </section>
+
+    <section class="animes-class" id="animes">
+        <div class="section-bar">
+            <div class="title">
+                <a href="#series">series</a>
+                <a href="#movies">movies</a>
+                <a href="#animes" class="active-pill">animes</a>
+                <a href="#trending">trending</a>
+            </div>
+            <div class="rating-filters" data-target="animes">
+                <button type="button" class="filter-btn active" data-min="0">all</button>
+                <button type="button" class="filter-btn" data-min="8.5">8.5+</button>
+                <button type="button" class="filter-btn" data-min="9.0">9.0+</button>
+            </div>
+        </div>
+        <div class="cards">
+            <a href="description-animes/attack-on-titan.html" class="card"
+                style="background: url(./posters/animes/attack-on-titan.webp) no-repeat center; background-size: cover;">
+                <h3>attack on titan</h3>
+                <p>Humanity hides behind giant walls to survive hu...</p>
+                <p>9.1 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/bleach.html" class="card"
+                style="background: url(./posters/animes/bleach.webp) no-repeat center; background-size: cover;">
+                <h3>bleach</h3>
+                <p>A teenager gains Soul Reaper powers to protect ...</p>
+                <p>8.3 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/death-note.html" class="card"
+                style="background: url(./posters/animes/death-note.webp) no-repeat center; background-size: cover;">
+                <h3>death note</h3>
+                <p>A high school student finds a notebook that kill...</p>
+                <p>8.9 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/demon-slayer.html" class="card"
+                style="background: url(./posters/animes/demon-slayer.webp) no-repeat center; background-size: cover;">
+                <h3>demon slayer</h3>
+                <p>A kind boy becomes a demon slayer to save his s...</p>
+                <p>8.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/hell's-paradise.html" class="card"
+                style="background: url(./posters/animes/hells-paradise.webp) no-repeat center; background-size: cover;">
+                <h3>hell's paradise</h3>
+                <p>A condemned ninja searches a deadly island for ...</p>
+                <p>8.1 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/jujutsu-kaisen.html" class="card"
+                style="background: url(./posters/animes/jujutsu-kaisen.webp) no-repeat center; background-size: cover;">
+                <h3>jujutsu kaisen</h3>
+                <p>A boy swallows a cursed finger and enters a ...</p>
+                <p>8.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/naruto.html" class="card"
+                style="background: url(./posters/animes/naruto.webp) no-repeat center; background-size: cover;">
+                <h3>naruto : shippuden</h3>
+                <p>Naruto returns to the village older to rescue ...</p>
+                <p>8.7 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/parasyte.html" class="card"
+                style="background: url(./posters/animes/parasyte.webp) no-repeat center; background-size: cover;">
+                <h3>parasyte</h3>
+                <p>Alien parasites invade Earth and take over human...</p>
+                <p>8.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/solo-leveling.html" class="card"
+                style="background: url(./posters/animes/solo-leveling.webp) no-repeat center; background-size: cover;">
+                <h3>solo leveling</h3>
+                <p>The weakest hunter levels up alone inside dark ...</p>
+                <p>8.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-animes/viland-saga.html" class="card"
+                style="background: url(./posters/animes/vinland\ saga.webp) no-repeat center; background-size: cover;">
+                <h3>vinland saga</h3>
+                <p>A young Viking seeks revenge before dreami ...</p>
+                <p>8.9 <i class="fa-solid fa-star"></i></p>
+            </a>
+        </div>
+    </section>
+
+    <section class="trending">
+        <div class="trending-banner-text">
+            <span class="banner-top">hi, there</span>
+            <span class="banner-bottom">Time for trending now</span>
+        </div>
+    </section>
+
+    <section class="trending-class" id="trending">
+        <div class="section-bar">
+            <div class="title">
+                <a href="#series">series</a>
+                <a href="#movies">movies</a>
+                <a href="#animes">animes</a>
+                <a href="#trending" class="active-pill">trending</a>
+            </div>
+            <div class="rating-filters" data-target="trending">
+                <button type="button" class="filter-btn active" data-min="0">all</button>
+                <button type="button" class="filter-btn" data-min="8.5">8.5+</button>
+                <button type="button" class="filter-btn" data-min="9.0">9.0+</button>
+            </div>
+        </div>
+        <div class="cards" id="trendingCards">
+            <a href="description-trending/the-odyssey.html" class="card"
+                style="background: url(./posters/trending/the-odyssey.webp) no-repeat center; background-size: cover;">
+                <h3>the odyssey</h3>
+                <p>Christopher Nolan's epic mythical journey across perilous seas.</p>
+                <p>8.9 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/jujutsu-kaisen.html" class="card"
+                style="background: url(./posters/trending/jujutsu-kaisen.webp) no-repeat center; background-size: cover;">
+                <h3>jujutsu kaisen: culling game</h3>
+                <p>Deadly sorcery tournament and intense battles dominating 2026.</p>
+                <p>8.8 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/the-boys.html" class="card"
+                style="background: url(./posters/trending/the-boys.webp) no-repeat center; background-size: cover;">
+                <h3>the boys: season 5</h3>
+                <p>The brutal, explosive final showdown against Homelander.</p>
+                <p>8.7 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/avengers-doomsday.html" class="card"
+                style="background: url(./posters/trending/avengers-doomsday.webp) no-repeat center; background-size: cover;">
+                <h3>avengers: doomsday</h3>
+                <p>Earth's mightiest heroes face the multiversal threat of Doctor Doom.</p>
+                <p>8.6 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/house-of-the-dragon.html" class="card"
+                style="background: url(./posters/trending/house-of-the-dragon.webp) no-repeat center; background-size: cover;">
+                <h3>house of the dragon</h3>
+                <p>Full-scale Targaryen civil war and massive dragon battles.</p>
+                <p>8.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/frieren.html" class="card"
+                style="background: url(./posters/trending/frieren-\ season-2.webp) no-repeat center; background-size: cover;">
+                <h3>frieren: season 2</h3>
+                <p>Emotional fantasy adventure and breathtaking magic animation.</p>
+                <p>9.2 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/spiderman-brand-new-day.html" class="card"
+                style="background: url(./posters/trending/spider-man.webp) no-repeat center; background-size: cover;">
+                <h3>spider-man: brand new day</h3>
+                <p>Peter Parker navigates a fresh start and dangerous new enemies.</p>
+                <p>8.4 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/Euphoria.html" class="card"
+                style="background: url(./posters/trending/euphoria.webp) no-repeat center; background-size: cover;">
+                <h3>euphoria: season 3</h3>
+                <p>High-stakes drama and raw storytelling returning to the spotlight.</p>
+                <p>8.3 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/dune-part3.html" class="card"
+                style="background: url(./posters/trending/dune-part3.webp) no-repeat center; background-size: cover;">
+                <h3>dune: Part three</h3>
+                <p>Paul Atreides faces the dark consequences of his galactic empire.</p>
+                <p>8.8 <i class="fa-solid fa-star"></i></p>
+            </a>
+        
+            <a href="description-trending/bleach.html" class="card"
+                style="background: url(./posters/trending/bleach.webp) no-repeat center; background-size: cover;">
+                <h3>bleach: tybw part 4</h3>
+                <p>The climactic final clash against Yhwach trending worldwide.</p>
+                <p>9.1 <i class="fa-solid fa-star"></i></p>
+            </a>
+        </div>
+    </section>
+
+    <section class="favorit" id="favorit">
+        <div class="cards-favorit cards">
+            <a href="description-animes/attack-on-titan.html" class="card"
+                style="background: url(./posters/animes/attack-on-titan.webp) no-repeat center; background-size: cover;">
+                <h3>attack on titan</h3>
+                <p>Personal top pick in anime.</p>
+                <p>9.1 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-series/breaking-bad.html" class="card"
+                style="background: url(./posters/series/breaking-bad.webp) no-repeat center; background-size: cover;">
+                <h3>breaking bad</h3>
+                <p>Personal top pick in series.</p>
+                <p>9.5 <i class="fa-solid fa-star"></i></p>
+            </a>
+            <a href="description-movies/deadpool.html" class="card"
+                style="background: url(./posters/movies/deadpool.webp) no-repeat center; background-size: cover;">
+                <h3>deadpool</h3>
+                <p>Personal top pick in movies.</p>
+                <p>8.0 <i class="fa-solid fa-star"></i></p>
+            </a>
+        </div>
+        <h2>top 3 for me</h2>
+    </section>
+
+    <div class="preview-modal" id="previewModal" aria-hidden="true">
+        <div class="preview-backdrop" id="previewBackdrop"></div>
+        <div class="preview-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="preview-close" id="previewClose" aria-label="Close preview">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="preview-poster" id="modalPoster"></div>
+            <div class="preview-info">
+                <span class="preview-badge" id="modalRating"></span>
+                <h3 id="modalTitle"></h3>
+                <p id="modalDesc"></p>
+                <div class="preview-actions">
+                    <a href="#" id="modalOpenPage" class="btn-primary">open full review</a>
+                    <button type="button" id="modalDirectGo" class="btn-secondary">go directly</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button type="button" class="back-to-top" id="backToTop" title="Back to top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <footer class="footer">
+        <div class="foot-left">
+            <h3>about the page</h3>
+            <a href="about.html">about us</a>
+            <a href="contact.html">contactez-nous</a>
+            <a style="cursor: pointer;"
+                onclick="alert('Thank you so much for visiting! I hope you found your next favorite movie or anime. Stay tuned, more is coming soon! ♥')">message
+                for you</a>
+        </div>
+        <div class="foot-right">
+            <h3>social media</h3>
+            <a target="_blank" href="https://www.facebook.com/abdelilah.salah.494305">facebook</a>
+            <a target="_blank" href="https://www.instagram.com/abde_salaah/">instagram</a>
+            <a style="cursor: pointer;" onclick="alert('0774789687')">whatssap</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="icon" type="image/png" href="icon.png">
+    <title>Contactez-Nous - REVIEWFLIX</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <div class="contenaire">
+        <a href="index.html" class="return" title="Back to home" aria-label="Back to home">
+            <i class="fa-solid fa-circle-left"></i>
+        </a>
+
+        <form action="" method="post" id="contactForm" novalidate>
+            <div class="back">
+                <div class="content">
+                    <h1>Contactez-Nous</h1>
+                    <h2>enter your information</h2>
+
+                    <div class="field-group">
+                        <div class="name">
+                            <img src="images/circle-user-solid-full.svg" alt="" width="20">
+                            <input autofocus required type="text" placeholder="full name" id="name">
+                        </div>
+                        <span class="field-error" id="nameError"></span>
+                    </div>
+
+                    <div class="field-group">
+                        <div class="pass">
+                            <img src="images/key-solid-full.svg" alt="" width="20">
+                            <input required type="email" placeholder="e-mail" id="email">
+                        </div>
+                        <span class="field-error" id="emailError"></span>
+                    </div>
+
+                    <div class="field-group">
+                        <div class="mssg">
+                            <textarea id="messageInput" placeholder="your message" required maxlength="150"
+                                minlength="15"></textarea>
+                        </div>
+                        <div class="msg-meta">
+                            <span class="field-error" id="msgError"></span>
+                            <span class="char-counter" id="charCounter">0 / 150</span>
+                        </div>
+                    </div>
+
+                    <div class="signing">
+                        <input type="submit" value="Envoyer">
+                    </div>
+
+                    <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <div class="foot-left">
+            <h3>about the page</h3>
+            <a href="about.html">about us</a>
+            <a href="contact.html">contactez-nous</a>
+            <a style="cursor: pointer;"
+                onclick="alert('Thank you so much for visiting! I hope you found your next favorite movie or anime. Stay tuned, more is coming soon! ♥')">message
+                for you</a>
+        </div>
+        <div class="foot-right">
+            <h3>social media</h3>
+            <a target="_blank" href="https://www.facebook.com/abdelilah.salah.494305">facebook</a>
+            <a target="_blank" href="https://www.instagram.com/abde_salaah/">instagram</a>
+            <a href="#" id="copyWhatsappBtn" title="Click to copy WhatsApp number">whatssap</a>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+
+</html>
